@@ -1,0 +1,257 @@
+/* ===========================
+   VARIABLES
+=========================== */
+
+:root{
+    --couleur-principale:#8a3b5a;
+    --couleur-secondaire:#f8f8f8;
+    --texte:#333;
+    --blanc:#ffffff;
+}
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#ececec;
+    color:var(--texte);
+    line-height:1.6;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.hero{
+    display:flex;
+    align-items:center;
+    gap:40px;
+
+    max-width:1200px;
+    margin:40px auto;
+
+    background:var(--blanc);
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.photo-profil{
+
+    width:180px;
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid var(--couleur-principale);
+}
+
+.intro h1{
+
+    color:var(--couleur-principale);
+
+    font-size:42px;
+
+    margin-bottom:10px;
+}
+
+.intro h2{
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+    color:#555;
+}
+
+.intro p{
+
+    text-align:justify;
+}
+
+/* ===========================
+   CONTENU
+=========================== */
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    gap:30px;
+
+    align-items:flex-start;
+}
+
+/* ===========================
+   COLONNE GAUCHE
+=========================== */
+
+.sidebar{
+
+    width:30%;
+
+    background:var(--blanc);
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.sidebar section{
+
+    margin-bottom:35px;
+}
+
+.sidebar h3{
+
+    color:var(--couleur-principale);
+
+    margin-bottom:15px;
+
+    border-bottom:2px solid var(--couleur-principale);
+
+    padding-bottom:8px;
+}
+
+.sidebar ul{
+
+    padding-left:20px;
+}
+
+.sidebar li{
+
+    margin-bottom:8px;
+}
+
+/* ===========================
+   COLONNE DROITE
+=========================== */
+
+.content{
+
+    flex:1;
+
+    background:var(--blanc);
+
+    padding:35px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.content h3{
+
+    color:var(--couleur-principale);
+
+    margin-bottom:25px;
+
+    border-bottom:2px solid var(--couleur-principale);
+
+    padding-bottom:10px;
+}
+
+/* ===========================
+   EXPERIENCES
+=========================== */
+
+.experience{
+
+    margin-bottom:40px;
+}
+
+.date{
+
+    color:gray;
+
+    font-size:14px;
+
+    margin-bottom:5px;
+}
+
+.entreprise{
+
+    color:var(--couleur-principale);
+
+    font-weight:bold;
+
+    margin-bottom:12px;
+}
+
+.experience ul{
+
+    padding-left:20px;
+}
+
+.experience li{
+
+    margin-bottom:6px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    text-align:center;
+
+    margin:40px 0;
+
+    color:#777;
+}
+
+/* ===========================
+   HOVER
+=========================== */
+
+h3:hover{
+
+    color:black;
+
+    transition:.3s;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .container{
+
+        flex-direction:column;
+    }
+
+    .sidebar{
+
+        width:100%;
+    }
+
+}
